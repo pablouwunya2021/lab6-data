@@ -1,0 +1,11 @@
+ggplot2
+lattice
+caret
+kknn
+dplyr
+tidyr
+Metrics
+scales
+tibble
+kableExtra
+RColorBrewer
